@@ -24,32 +24,96 @@
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-log-in.png",
       "caption": "The Log In dialog with the email form open."
     },
-    "dst-users-guide-fig-dashboard-my-screenings": {
+    "dst-users-guide-fig-getting-started-request-account": {
       "figNumber": 4,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-request-account.png",
+      "caption": "The Request an Account dialog."
+    },
+    "dst-users-guide-fig-getting-started-forgot-password": {
+      "figNumber": 5,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-forgot-password.png",
+      "caption": "The Forgot Password dialog."
+    },
+    "dst-users-guide-fig-getting-started-set-new-password": {
+      "figNumber": 6,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-set-new-password.png",
+      "caption": "The Set New Password dialog."
+    },
+    "dst-users-guide-fig-getting-started-account-locked": {
+      "figNumber": 7,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-account-locked.png",
+      "caption": "The Account Locked view of the Log In dialog."
+    },
+    "dst-users-guide-fig-getting-started-session-expiring": {
+      "figNumber": 8,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-session-expiring.png",
+      "caption": "The Session Expiring notice."
+    },
+    "dst-users-guide-fig-getting-started-session-expired": {
+      "figNumber": 9,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/getting-started-session-expired.png",
+      "caption": "The Session Expired dialog."
+    },
+    "dst-users-guide-fig-dashboard-my-screenings": {
+      "figNumber": 10,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-my-screenings.png",
       "caption": "The Dashboard, My Screenings tab."
     },
+    "dst-users-guide-fig-dashboard-info-ticker": {
+      "figNumber": 11,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-info-ticker.png",
+      "caption": "Information ticker on the Dashboard."
+    },
+    "dst-users-guide-fig-dashboard-filter-chips": {
+      "figNumber": 12,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-filter-chips.png",
+      "caption": "Filter chips on the My Screenings tab."
+    },
     "dst-users-guide-fig-dashboard-row-actions": {
-      "figNumber": 5,
+      "figNumber": 13,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-row-actions.png",
-      "caption": "Row actions for a screening the user facilitates."
+      "caption": "Row actions for a screening you facilitate."
     },
     "dst-users-guide-fig-dashboard-empty-state": {
-      "figNumber": 6,
+      "figNumber": 14,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-empty-state.png",
-      "caption": "The My Screenings tab before the user has any screenings."
+      "caption": "The My Screenings tab before you have any screenings."
     },
     "dst-users-guide-fig-dashboard-my-reviews": {
-      "figNumber": 7,
+      "figNumber": 15,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -57,15 +121,23 @@
       "caption": "The My Reviews tab."
     },
     "dst-users-guide-fig-dashboard-search-catalog": {
-      "figNumber": 8,
+      "figNumber": 16,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-search-catalog.png",
       "caption": "The Search Catalog tab."
     },
+    "dst-users-guide-fig-dashboard-request-access": {
+      "figNumber": 17,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-request-access.png",
+      "caption": "The Request Access dialog."
+    },
     "dst-users-guide-fig-dashboard-new-screening-nid": {
-      "figNumber": 9,
+      "figNumber": 18,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -73,7 +145,7 @@
       "caption": "The New Screening dialog, completed for a USACE dam from the NID."
     },
     "dst-users-guide-fig-dashboard-new-screening-testing": {
-      "figNumber": 10,
+      "figNumber": 19,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -81,7 +153,7 @@
       "caption": "A Testing screening with NGVD29 entered as an Other vertical datum."
     },
     "dst-users-guide-fig-dashboard-new-screening-dam-search": {
-      "figNumber": 11,
+      "figNumber": 20,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -89,7 +161,7 @@
       "caption": "Dam search showing an NID match."
     },
     "dst-users-guide-fig-dashboard-new-screening-dam-search-common": {
-      "figNumber": 12,
+      "figNumber": 21,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -97,7 +169,7 @@
       "caption": "Dam search for a name shared by several dams."
     },
     "dst-users-guide-fig-dashboard-new-screening": {
-      "figNumber": 13,
+      "figNumber": 22,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -105,7 +177,7 @@
       "caption": "The New Screening dialog, completed for a dam entered manually."
     },
     "dst-users-guide-fig-dashboard-new-screening-usace-facilitator": {
-      "figNumber": 14,
+      "figNumber": 23,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -113,15 +185,31 @@
       "caption": "Choosing a USACE Facilitator for a USACE dam."
     },
     "dst-users-guide-fig-dashboard-manage-team": {
-      "figNumber": 15,
+      "figNumber": 24,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-manage-team.png",
       "caption": "The Manage Team dialog."
     },
+    "dst-users-guide-fig-dashboard-copy-screening": {
+      "figNumber": 25,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-copy-screening.png",
+      "caption": "The Copy Screening dialog."
+    },
+    "dst-users-guide-fig-dashboard-rename-screening": {
+      "figNumber": 26,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "030-getting-started.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dashboard-rename-screening.png",
+      "caption": "The Rename Screening dialog."
+    },
     "dst-users-guide-fig-getting-started-profile": {
-      "figNumber": 16,
+      "figNumber": 27,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "030-getting-started.mdx",
@@ -129,23 +217,143 @@
       "caption": "The Profile page."
     },
     "dst-users-guide-fig-working-in-dst-screening-page": {
-      "figNumber": 17,
+      "figNumber": 28,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-screening-page.png",
       "caption": "The layout of a screening page, shown on the Operational Data page."
     },
+    "dst-users-guide-fig-working-in-dst-notification-bell": {
+      "figNumber": 29,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-notification-bell.png",
+      "caption": "The notification bell with a count of unread notifications."
+    },
+    "dst-users-guide-fig-working-in-dst-notifications-list": {
+      "figNumber": 30,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-notifications-list.png",
+      "caption": "The Notifications list."
+    },
+    "dst-users-guide-fig-working-in-dst-about-dialog": {
+      "figNumber": 31,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-about-dialog.png",
+      "caption": "The About the DST dialog."
+    },
+    "dst-users-guide-fig-working-in-dst-faqs": {
+      "figNumber": 32,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-faqs.png",
+      "caption": "The FAQs page."
+    },
+    "dst-users-guide-fig-working-in-dst-breadcrumb": {
+      "figNumber": 33,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-breadcrumb.png",
+      "caption": "The breadcrumb on a failure mode location page."
+    },
+    "dst-users-guide-fig-working-in-dst-navigation-collapsed": {
+      "figNumber": 34,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-navigation-collapsed.png",
+      "caption": "The module navigation collapsed to icons."
+    },
+    "dst-users-guide-fig-working-in-dst-more-menu": {
+      "figNumber": 35,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-more-menu.png",
+      "caption": "The More menu in the sub-navigation bar."
+    },
+    "dst-users-guide-fig-working-in-dst-phone-navigation": {
+      "figNumber": 36,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-phone-navigation.png",
+      "caption": "Open navigation on a phone."
+    },
+    "dst-users-guide-fig-working-in-dst-presence": {
+      "figNumber": 37,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-presence.png",
+      "caption": "Another user on the screening, with the pointer resting on the user's circle."
+    },
+    "dst-users-guide-fig-working-in-dst-updating": {
+      "figNumber": 38,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-updating.png",
+      "caption": "A system response updating after an input change."
+    },
     "dst-users-guide-fig-working-in-dst-page-messages": {
-      "figNumber": 18,
+      "figNumber": 39,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-page-messages.png",
       "caption": "The page messages list, with an error and a required input, and the highlighted cell."
     },
+    "dst-users-guide-fig-working-in-dst-go-to-link": {
+      "figNumber": 40,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-go-to-link.png",
+      "caption": "A page message with a Go to link."
+    },
+    "dst-users-guide-fig-working-in-dst-site-alerts-open": {
+      "figNumber": 41,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-site-alerts-open.png",
+      "caption": "Site alerts opened from the sub-navigation bar."
+    },
+    "dst-users-guide-fig-working-in-dst-site-alerts-banners": {
+      "figNumber": 42,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-site-alerts-banners.png",
+      "caption": "Site alerts on the Dashboard."
+    },
+    "dst-users-guide-fig-working-in-dst-table-toolbar": {
+      "figNumber": 43,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-table-toolbar-buttons.png",
+      "caption": "The table toolbar."
+    },
+    "dst-users-guide-fig-working-in-dst-chart-buttons": {
+      "figNumber": 44,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-chart-buttons.png",
+      "caption": "The buttons of a chart."
+    },
     "dst-users-guide-fig-working-in-dst-summary-tray": {
-      "figNumber": 19,
+      "figNumber": 45,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
@@ -153,15 +361,23 @@
       "caption": "A summary tray open at half height."
     },
     "dst-users-guide-fig-working-in-dst-verification": {
-      "figNumber": 20,
+      "figNumber": 46,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-verification.png",
       "caption": "The Operational Data page before (top) and after (bottom) verification."
     },
+    "dst-users-guide-fig-working-in-dst-phone-verify": {
+      "figNumber": 47,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/working-in-dst-phone-verify.png",
+      "caption": "The verification panel on a phone."
+    },
     "dst-users-guide-fig-working-in-dst-submission-readiness": {
-      "figNumber": 21,
+      "figNumber": 48,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
@@ -169,7 +385,7 @@
       "caption": "The Submission Readiness page."
     },
     "dst-users-guide-fig-working-in-dst-input-lock": {
-      "figNumber": 22,
+      "figNumber": 49,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx",
@@ -177,15 +393,23 @@
       "caption": "A screening with its inputs locked for review."
     },
     "dst-users-guide-fig-screening-information-overview": {
-      "figNumber": 23,
+      "figNumber": 50,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "101-overview.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-information-overview.png",
       "caption": "The Overview page."
     },
+    "dst-users-guide-fig-overview-reset-dam-location": {
+      "figNumber": 51,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "101-overview.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/overview-reset-dam-location.png",
+      "caption": "Set Location and Reset Dam Location on the map of a dam linked to the NID."
+    },
     "dst-users-guide-fig-dam-data-nid": {
-      "figNumber": 24,
+      "figNumber": 52,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx",
@@ -193,7 +417,7 @@
       "caption": "The Dam Data page for a dam taken from the NID."
     },
     "dst-users-guide-fig-dam-data-reset-to-nid": {
-      "figNumber": 25,
+      "figNumber": 53,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx",
@@ -201,7 +425,7 @@
       "caption": "Resetting an edited value to the NID value."
     },
     "dst-users-guide-fig-dam-data-override-justification": {
-      "figNumber": 26,
+      "figNumber": 54,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx",
@@ -209,15 +433,31 @@
       "caption": "The justification for a value that differs from the NID."
     },
     "dst-users-guide-fig-dam-data-refetch-preview": {
-      "figNumber": 27,
+      "figNumber": 55,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-data-refetch-preview.png",
       "caption": "Comparing the screening with the current NID record."
     },
+    "dst-users-guide-fig-dam-data-owner-types": {
+      "figNumber": 56,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "102-dam-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-data-owner-types.png",
+      "caption": "Owner Type(s) with its primary type marked."
+    },
+    "dst-users-guide-fig-dam-data-key-elevations": {
+      "figNumber": 57,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "102-dam-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-data-key-elevations.png",
+      "caption": "The Key Elevations & Storage section."
+    },
     "dst-users-guide-fig-dam-data-summary-tray": {
-      "figNumber": 28,
+      "figNumber": 58,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx",
@@ -225,15 +465,23 @@
       "caption": "The Dam data summary tray for an NID dam."
     },
     "dst-users-guide-fig-operational-data-stage-storage": {
-      "figNumber": 29,
+      "figNumber": 59,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "103-operational-data.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/operational-data-stage-storage.png",
       "caption": "The Operational Data page, Stage-Storage relationship."
     },
+    "dst-users-guide-fig-operational-data-stage-outflow": {
+      "figNumber": 60,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "103-operational-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/operational-data-stage-outflow.png",
+      "caption": "The Stage-Outflow relationship."
+    },
     "dst-users-guide-fig-operational-data-tailwater": {
-      "figNumber": 30,
+      "figNumber": 61,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "103-operational-data.mdx",
@@ -241,15 +489,55 @@
       "caption": "The Tailwater relationship by the Rating Curve method, with the derived headwater-tailwater curve."
     },
     "dst-users-guide-fig-screening-management": {
-      "figNumber": 31,
+      "figNumber": 62,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "104-screening-management.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management.png",
       "caption": "The Screening Management page."
     },
+    "dst-users-guide-fig-screening-management-add-member": {
+      "figNumber": 63,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "104-screening-management.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management-add-member.png",
+      "caption": "Searching for a person to add to the team."
+    },
+    "dst-users-guide-fig-screening-management-under-review": {
+      "figNumber": 64,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "104-screening-management.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management-under-review.png",
+      "caption": "The Team Management note on a screening under review."
+    },
+    "dst-users-guide-fig-screening-management-add-level": {
+      "figNumber": 65,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "104-screening-management.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management-add-level.png",
+      "caption": "Adding a review level."
+    },
+    "dst-users-guide-fig-screening-management-no-review-lead": {
+      "figNumber": 66,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "104-screening-management.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management-no-review-lead.png",
+      "caption": "A review level with no review lead."
+    },
+    "dst-users-guide-fig-screening-management-reviewer-overlap": {
+      "figNumber": 67,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "104-screening-management.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/screening-management-reviewer-overlap.png",
+      "caption": "Reviewer overlap note."
+    },
     "dst-users-guide-fig-screening-activity": {
-      "figNumber": 32,
+      "figNumber": 68,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "105-screening-activity.mdx",
@@ -257,7 +545,7 @@
       "caption": "The Screening Activity page."
     },
     "dst-users-guide-fig-documents-list": {
-      "figNumber": 33,
+      "figNumber": 69,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx",
@@ -265,39 +553,95 @@
       "caption": "The Documents page in list view."
     },
     "dst-users-guide-fig-documents-add": {
-      "figNumber": 34,
+      "figNumber": 70,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-add.png",
       "caption": "The Add Documents dialog."
     },
+    "dst-users-guide-fig-documents-add-rejected": {
+      "figNumber": 71,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-add-rejected.png",
+      "caption": "Files left out of an upload."
+    },
+    "dst-users-guide-fig-documents-upload-panel": {
+      "figNumber": 72,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-upload-panel.png",
+      "caption": "The upload panel with its details shown."
+    },
     "dst-users-guide-fig-documents-grid": {
-      "figNumber": 35,
+      "figNumber": 73,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-grid.png",
       "caption": "The Documents page in grid view."
     },
+    "dst-users-guide-fig-documents-edit": {
+      "figNumber": 74,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-edit.png",
+      "caption": "The Edit Document dialog."
+    },
+    "dst-users-guide-fig-documents-selection": {
+      "figNumber": 75,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-selection.png",
+      "caption": "The selection bar with three documents selected."
+    },
+    "dst-users-guide-fig-documents-delete": {
+      "figNumber": 76,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-delete.png",
+      "caption": "The Delete Document dialog for a linked document."
+    },
     "dst-users-guide-fig-documents-supporting": {
-      "figNumber": 36,
+      "figNumber": 77,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-supporting.png",
       "caption": "Supporting documents in a summary tray."
     },
+    "dst-users-guide-fig-documents-link": {
+      "figNumber": 78,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "150-documents.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/documents-link.png",
+      "caption": "The Link documents dialog with two documents selected."
+    },
     "dst-users-guide-fig-flood-hazard-user-defined": {
-      "figNumber": 37,
+      "figNumber": 79,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "201-flood-hazard.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/flood-hazard-user-defined.png",
       "caption": "The Flood Hazard page with a user-defined curve."
     },
+    "dst-users-guide-fig-flood-hazard-summary-tray": {
+      "figNumber": 80,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "201-flood-hazard.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/flood-hazard-summary-tray.png",
+      "caption": "The Flood hazard summary tray."
+    },
     "dst-users-guide-fig-stage-duration-dst-based": {
-      "figNumber": 38,
+      "figNumber": 81,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "202-stage-duration.mdx",
@@ -305,63 +649,167 @@
       "caption": "The Stage Duration page with a DST-based curve from CWMS."
     },
     "dst-users-guide-fig-stage-duration-source-unavailable": {
-      "figNumber": 39,
+      "figNumber": 82,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "202-stage-duration.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-source-unavailable.png",
       "caption": "The DST Based option unavailable, with its tooltip."
     },
+    "dst-users-guide-fig-stage-duration-source-info": {
+      "figNumber": 83,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-source-info.png",
+      "caption": "The data source details of a DST-based record."
+    },
+    "dst-users-guide-fig-stage-duration-trimmed-period": {
+      "figNumber": 84,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-trimmed-period.png",
+      "caption": "A trimmed period and the Untrimmed check box."
+    },
+    "dst-users-guide-fig-stage-duration-user-curve": {
+      "figNumber": 85,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-user-curve.png",
+      "caption": "A user-defined stage–duration relationship."
+    },
+    "dst-users-guide-fig-stage-duration-single-elevation": {
+      "figNumber": 86,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-single-elevation.png",
+      "caption": "A normal pool elevation that follows Dam Data."
+    },
+    "dst-users-guide-fig-stage-duration-single-elevation-manual": {
+      "figNumber": 87,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-single-elevation-manual.png",
+      "caption": "A normal pool elevation entered in place of the Dam Data value, waiting for its justification."
+    },
+    "dst-users-guide-fig-stage-duration-paste": {
+      "figNumber": 88,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "202-stage-duration.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/stage-duration-paste.png",
+      "caption": "The Paste stage time series dialog."
+    },
     "dst-users-guide-fig-seismic-hazard-dst-based": {
-      "figNumber": 40,
+      "figNumber": 89,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "203-seismic-hazard.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-dst-based.png",
       "caption": "The Seismic Hazard page with DST-based curves from USGS."
     },
+    "dst-users-guide-fig-seismic-hazard-not-fetched": {
+      "figNumber": 90,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "203-seismic-hazard.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-not-fetched.png",
+      "caption": "The Seismic Hazard page before the USGS curves are fetched."
+    },
+    "dst-users-guide-fig-seismic-hazard-source-info": {
+      "figNumber": 91,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "203-seismic-hazard.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-source-info.png",
+      "caption": "The data source details of the USGS curves."
+    },
     "dst-users-guide-fig-seismic-hazard-user-defined": {
-      "figNumber": 41,
+      "figNumber": 92,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "203-seismic-hazard.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-user-defined.png",
       "caption": "User-defined seismic hazard curves."
     },
-    "dst-users-guide-fig-dam-information-page": {
-      "figNumber": 42,
+    "dst-users-guide-fig-seismic-hazard-add-curve": {
+      "figNumber": 93,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "203-seismic-hazard.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-add-curve.png",
+      "caption": "The Add hazard curve dialog."
+    },
+    "dst-users-guide-fig-seismic-hazard-curve-menu": {
+      "figNumber": 94,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "203-seismic-hazard.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/seismic-hazard-curve-menu.png",
+      "caption": "The menu of a curve chip."
+    },
+    "dst-users-guide-fig-dam-information-features": {
+      "figNumber": 95,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx",
-      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-page.png",
-      "caption": "The top of the Dam Information page for a dam with embankment and concrete sections."
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-features.png",
+      "caption": "Embankment features, with a core trench, a conduit and downstream slope protection selected."
+    },
+    "dst-users-guide-fig-dam-information-materials": {
+      "figNumber": 96,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "310-dam-information.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-materials.png",
+      "caption": "The embankment materials table."
     },
     "dst-users-guide-fig-dam-information-gradation": {
-      "figNumber": 43,
+      "figNumber": 97,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-gradation.png",
       "caption": "The gradation dialog."
     },
-    "dst-users-guide-fig-dam-information-cross-sections": {
-      "figNumber": 44,
+    "dst-users-guide-fig-dam-information-unit-weight": {
+      "figNumber": 98,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx",
-      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-cross-sections.png",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-unit-weight.png",
+      "caption": "A triangular concrete unit weight."
+    },
+    "dst-users-guide-fig-dam-information-cross-sections": {
+      "figNumber": 99,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "310-dam-information.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-section-cards.png",
       "caption": "Cross section cards."
     },
     "dst-users-guide-fig-dam-information-abutment-slopes": {
-      "figNumber": 45,
+      "figNumber": 100,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-abutment-slopes.png",
       "caption": "The Abutment Slopes section."
     },
+    "dst-users-guide-fig-cross-section-editors-leave-page": {
+      "figNumber": 101,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "311-cross-section-editors.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/cross-section-editors-leave-page.png",
+      "caption": "The Unsaved Cross Section Changes dialog."
+    },
     "dst-users-guide-fig-dam-information-section-start": {
-      "figNumber": 46,
+      "figNumber": 102,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -369,7 +817,7 @@
       "caption": "The starting choices on the canvas of a new embankment cross section."
     },
     "dst-users-guide-fig-dam-information-point-menu": {
-      "figNumber": 47,
+      "figNumber": 103,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -377,7 +825,7 @@
       "caption": "The point editor, opened on a crest point."
     },
     "dst-users-guide-fig-dam-information-image-calibration": {
-      "figNumber": 48,
+      "figNumber": 104,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -385,7 +833,7 @@
       "caption": "A reference image calibrated by scale and datum."
     },
     "dst-users-guide-fig-dam-information-embankment-editor": {
-      "figNumber": 49,
+      "figNumber": 105,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -393,7 +841,7 @@
       "caption": "The embankment editor."
     },
     "dst-users-guide-fig-dam-information-embankment-generator": {
-      "figNumber": 50,
+      "figNumber": 106,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -401,15 +849,31 @@
       "caption": "The Generate embankment drawing dialog with a zoned embankment."
     },
     "dst-users-guide-fig-dam-information-concrete-editor": {
-      "figNumber": 51,
+      "figNumber": 107,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/dam-information-concrete-editor.png",
       "caption": "The concrete editor with a non-overflow section."
     },
+    "dst-users-guide-fig-cross-section-editors-gated-section": {
+      "figNumber": 108,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "311-cross-section-editors.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/cross-section-editors-gated-section.png",
+      "caption": "A gated overflow section with the Gate tab selected."
+    },
+    "dst-users-guide-fig-cross-section-editors-forces": {
+      "figNumber": 109,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "311-cross-section-editors.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/cross-section-editors-forces.png",
+      "caption": "Two applied forces on the Forces tab."
+    },
     "dst-users-guide-fig-dam-information-import-points": {
-      "figNumber": 52,
+      "figNumber": 110,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx",
@@ -417,23 +881,55 @@
       "caption": "The Import points dialog in the concrete editor."
     },
     "dst-users-guide-fig-failure-mode-screening-page": {
-      "figNumber": 53,
+      "figNumber": 111,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "320-failure-mode-screening.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-screening-page.png",
       "caption": "A step of the Failure Mode Screening questionnaire."
     },
+    "dst-users-guide-fig-failure-mode-screening-summary": {
+      "figNumber": 112,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "320-failure-mode-screening.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-screening-summary.png",
+      "caption": "The summary of a completed questionnaire."
+    },
+    "dst-users-guide-fig-failure-mode-screening-step-not-applicable": {
+      "figNumber": 113,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "320-failure-mode-screening.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-screening-step-not-applicable.png",
+      "caption": "A step that does not apply to the dam."
+    },
     "dst-users-guide-fig-failure-mode-selection-page": {
-      "figNumber": 54,
+      "figNumber": 114,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "330-failure-mode-selection.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-selection-page.png",
       "caption": "The Failure Mode Selection page."
     },
+    "dst-users-guide-fig-failure-mode-selection-undecided": {
+      "figNumber": 115,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "330-failure-mode-selection.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-selection-undecided.png",
+      "caption": "Undecided failure modes, with the note on a Pending recommendation."
+    },
+    "dst-users-guide-fig-failure-mode-selection-rationale": {
+      "figNumber": 116,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "330-failure-mode-selection.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-selection-rationale.png",
+      "caption": "The Exclusion rationale dialog."
+    },
     "dst-users-guide-fig-failure-mode-selection-review-change": {
-      "figNumber": 55,
+      "figNumber": 117,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "330-failure-mode-selection.mdx",
@@ -441,7 +937,7 @@
       "caption": "Reviewing a changed recommendation."
     },
     "dst-users-guide-fig-failure-mode-evaluation-page": {
-      "figNumber": 56,
+      "figNumber": 118,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "340-failure-mode-evaluation.mdx",
@@ -449,7 +945,7 @@
       "caption": "The Failure Mode Evaluation page."
     },
     "dst-users-guide-fig-failure-mode-evaluation-curves-menu": {
-      "figNumber": 57,
+      "figNumber": 119,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "340-failure-mode-evaluation.mdx",
@@ -457,7 +953,7 @@
       "caption": "The Curves list of the System Response Preview."
     },
     "dst-users-guide-fig-failure-mode-evaluation-row-menu": {
-      "figNumber": 58,
+      "figNumber": 120,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "341-locations.mdx",
@@ -465,23 +961,47 @@
       "caption": "The row menu of a failure mode with one location."
     },
     "dst-users-guide-fig-failure-mode-evaluation-toolbar": {
-      "figNumber": 59,
+      "figNumber": 121,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "342-failure-mode-pages.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-evaluation-toolbar.png",
       "caption": "The heading and toolbar of a failure mode page."
     },
+    "dst-users-guide-fig-failure-mode-pages-auto-badge": {
+      "figNumber": 122,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "342-failure-mode-pages.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-pages-auto-badge.png",
+      "caption": "An input with a DST default, marked Auto."
+    },
+    "dst-users-guide-fig-failure-mode-pages-manual-badge": {
+      "figNumber": 123,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "342-failure-mode-pages.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-pages-manual-badge.png",
+      "caption": "An input changed from its DST default, marked Manual."
+    },
     "dst-users-guide-fig-failure-mode-evaluation-overrides": {
-      "figNumber": 60,
+      "figNumber": 124,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "342-failure-mode-pages.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-evaluation-overrides.png",
       "caption": "An overrides section with one parameter overridden."
     },
+    "dst-users-guide-fig-failure-mode-pages-summary-collapsed": {
+      "figNumber": 125,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "342-failure-mode-pages.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-pages-summary-collapsed.png",
+      "caption": "The collapsed Failure mode summary tray."
+    },
     "dst-users-guide-fig-failure-mode-evaluation-summary-tray": {
-      "figNumber": 61,
+      "figNumber": 126,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "342-failure-mode-pages.mdx",
@@ -489,7 +1009,7 @@
       "caption": "The Failure mode summary tray."
     },
     "dst-users-guide-fig-failure-mode-evaluation-system-response": {
-      "figNumber": 62,
+      "figNumber": 127,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx",
@@ -497,7 +1017,7 @@
       "caption": "The System Response section of a failure mode page."
     },
     "dst-users-guide-fig-failure-mode-evaluation-nodal-cards": {
-      "figNumber": 63,
+      "figNumber": 128,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx",
@@ -505,7 +1025,7 @@
       "caption": "The node cards of the Nodal System Response section."
     },
     "dst-users-guide-fig-failure-mode-evaluation-nodal-detail": {
-      "figNumber": 64,
+      "figNumber": 129,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx",
@@ -513,7 +1033,7 @@
       "caption": "The dialog of a node."
     },
     "dst-users-guide-fig-failure-mode-evaluation-event-tree-stages": {
-      "figNumber": 65,
+      "figNumber": 130,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx",
@@ -521,15 +1041,23 @@
       "caption": "The Stages to evaluate section."
     },
     "dst-users-guide-fig-failure-mode-evaluation-event-tree": {
-      "figNumber": 66,
+      "figNumber": 131,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/failure-mode-evaluation-event-tree.png",
       "caption": "The Event tree evaluation section with a node selected."
     },
+    "dst-users-guide-fig-event-trees-mirrored-node": {
+      "figNumber": 132,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "344-event-trees.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/event-trees-mirrored-node.png",
+      "caption": "A node that mirrors its source node."
+    },
     "dst-users-guide-fig-failure-mode-evaluation-event-tree-results": {
-      "figNumber": 67,
+      "figNumber": 133,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx",
@@ -537,79 +1065,223 @@
       "caption": "The system response of an event tree with two branches."
     },
     "dst-users-guide-fig-pfm-01-page": {
-      "figNumber": 68,
+      "figNumber": 134,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "351-pfm-01.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-01-page.png",
       "caption": "The PFM-01 page."
     },
+    "dst-users-guide-fig-pfm-01-duration-help": {
+      "figNumber": 135,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "351-pfm-01.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-01-duration-help.png",
+      "caption": "The information note of the overtopping duration."
+    },
+    "dst-users-guide-fig-pfm-01-clear-adjustments-dialog": {
+      "figNumber": 136,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "351-pfm-01.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-01-clear-adjustments-dialog.png",
+      "caption": "The Clear nodal probability adjustments? dialog."
+    },
     "dst-users-guide-fig-pfm-02-page": {
-      "figNumber": 69,
+      "figNumber": 137,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "352-pfm-02.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-02-page.png",
       "caption": "The PFM-02 page."
     },
+    "dst-users-guide-fig-pfm-02-where": {
+      "figNumber": 138,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "352-pfm-02.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-02-where.png",
+      "caption": "An example Where? note for a PFM-02 abutment location with a bench."
+    },
     "dst-users-guide-fig-pfm-03-page": {
-      "figNumber": 70,
+      "figNumber": 139,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "353-pfm-03.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-03-page.png",
       "caption": "The PFM-03 page."
     },
+    "dst-users-guide-fig-pfm-03-where": {
+      "figNumber": 140,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "353-pfm-03.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-03-where.png",
+      "caption": "The Where? note of a PFM-03 location."
+    },
+    "dst-users-guide-fig-pfm-03-slope-help": {
+      "figNumber": 141,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "353-pfm-03.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-03-slope-help.png",
+      "caption": "The information note of a PFM-03 geometry input."
+    },
     "dst-users-guide-fig-pfm-04-page": {
-      "figNumber": 71,
+      "figNumber": 142,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-04-page.png",
       "caption": "The PFM-04 page."
     },
+    "dst-users-guide-fig-pfm-04-initiation-manual": {
+      "figNumber": 143,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "354-pfm-04.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-04-initiation-manual.png",
+      "caption": "An initiation material changed from the default."
+    },
+    "dst-users-guide-fig-pfm-04-no-usable-materials": {
+      "figNumber": 144,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "354-pfm-04.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-04-no-usable-materials.png",
+      "caption": "The Initiation material drop-down before the flaw is placed."
+    },
     "dst-users-guide-fig-pfm-05-page": {
-      "figNumber": 72,
+      "figNumber": 145,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-05-page.png",
       "caption": "The PFM-05 page."
     },
+    "dst-users-guide-fig-pfm-05-conduit-not-used": {
+      "figNumber": 146,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "355-pfm-05.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-05-conduit-not-used.png",
+      "caption": "Conduit construction inputs not used while leakage is observed."
+    },
+    "dst-users-guide-fig-pfm-05-pathway-materials": {
+      "figNumber": 147,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "355-pfm-05.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-05-pathway-materials.png",
+      "caption": "The Pathway materials list."
+    },
     "dst-users-guide-fig-pfm-06-page": {
-      "figNumber": 73,
+      "figNumber": 148,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-06-page.png",
       "caption": "The PFM-06 page with DST Based SRP selected."
     },
+    "dst-users-guide-fig-pfm-06-where": {
+      "figNumber": 149,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "356-pfm-06.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-06-where.png",
+      "caption": "An example Where? note for a PFM-06 location."
+    },
     "dst-users-guide-fig-pfm-07-page": {
-      "figNumber": 74,
+      "figNumber": 150,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-07-page.png",
       "caption": "The PFM-07 page with User Defined SRP selected."
     },
+    "dst-users-guide-fig-pfm-07-characterization": {
+      "figNumber": 151,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "357-pfm-07.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-07-characterization.png",
+      "caption": "The Contact flaw and seepage pathway section of the PFM-07 page."
+    },
+    "dst-users-guide-fig-pfm-07-contact-help": {
+      "figNumber": 152,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "357-pfm-07.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-07-contact-help.png",
+      "caption": "The Contact information popover."
+    },
+    "dst-users-guide-fig-pfm-07-node-cards": {
+      "figNumber": 153,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "357-pfm-07.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-07-node-cards.png",
+      "caption": "The PFM-07 node assumption cards."
+    },
+    "dst-users-guide-fig-pfm-07-overrides": {
+      "figNumber": 154,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "357-pfm-07.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-07-overrides.png",
+      "caption": "Advanced initiation overrides with the screening defaults."
+    },
     "dst-users-guide-fig-pfm-08-page": {
-      "figNumber": 75,
+      "figNumber": 155,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "358-pfm-08.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-08-page.png",
       "caption": "The PFM-08 page with DST Based SRP selected."
     },
+    "dst-users-guide-fig-pfm-08-climate-help": {
+      "figNumber": 156,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "358-pfm-08.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-08-climate-help.png",
+      "caption": "The Climate information popover."
+    },
+    "dst-users-guide-fig-pfm-08-crest-material-manual": {
+      "figNumber": 157,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "358-pfm-08.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-08-crest-material-manual.png",
+      "caption": "Governing crest material set to a less crack-prone material."
+    },
     "dst-users-guide-fig-pfm-09-page": {
-      "figNumber": 76,
+      "figNumber": 158,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "359-pfm-09.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-09-page.png",
       "caption": "The PFM-09 page with DST Based SRP selected."
     },
+    "dst-users-guide-fig-pfm-09-crest-material-manual": {
+      "figNumber": 159,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "359-pfm-09.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-09-crest-material-manual.png",
+      "caption": "Governing crest material set to a less crack-prone material."
+    },
+    "dst-users-guide-fig-pfm-09-climate-help": {
+      "figNumber": 160,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "359-pfm-09.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-09-climate-help.png",
+      "caption": "The Freeze-duration climate information popover."
+    },
     "dst-users-guide-fig-pfm-10-page": {
-      "figNumber": 77,
+      "figNumber": 161,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx",
@@ -617,23 +1289,71 @@
       "caption": "The top of the PFM-10 page."
     },
     "dst-users-guide-fig-pfm-10-floating-schematic": {
-      "figNumber": 78,
+      "figNumber": 162,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-floating-schematic.png",
       "caption": "The floating seepage system schematic with its readings."
     },
+    "dst-users-guide-fig-pfm-10-sand-overrides": {
+      "figNumber": 163,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-sand-overrides.png",
+      "caption": "Foundation sand characterization with its overrides open."
+    },
+    "dst-users-guide-fig-pfm-10-confining": {
+      "figNumber": 164,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-confining.png",
+      "caption": "The Confining layer section with a confirmed layer."
+    },
+    "dst-users-guide-fig-pfm-10-upstream": {
+      "figNumber": 165,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-upstream.png",
+      "caption": "The Upstream seepage path section when no length is added."
+    },
+    "dst-users-guide-fig-pfm-10-berm": {
+      "figNumber": 166,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-berm.png",
+      "caption": "The Downstream seepage berm section."
+    },
+    "dst-users-guide-fig-pfm-10-roof": {
+      "figNumber": 167,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-roof.png",
+      "caption": "The Pipe roof support section with a confirmed confining layer."
+    },
+    "dst-users-guide-fig-pfm-10-observed": {
+      "figNumber": 168,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "360-pfm-10.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-observed.png",
+      "caption": "The Observed performance section with no seepage observed."
+    },
     "dst-users-guide-fig-pfm-10-system-response": {
-      "figNumber": 79,
+      "figNumber": 169,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-10-system-response.png",
-      "caption": "The PFM-10 system response with toe and daylight pathways and a revised node."
+      "caption": "The PFM-10 system response with toe and daylight pathways."
     },
     "dst-users-guide-fig-pfm-11-page": {
-      "figNumber": 80,
+      "figNumber": 170,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx",
@@ -641,7 +1361,7 @@
       "caption": "The PFM-11 page."
     },
     "dst-users-guide-fig-pfm-11-event-tree": {
-      "figNumber": 81,
+      "figNumber": 171,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx",
@@ -649,7 +1369,7 @@
       "caption": "The PFM-11 event tree with Node 2 selected."
     },
     "dst-users-guide-fig-pfm-12-page": {
-      "figNumber": 82,
+      "figNumber": 172,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx",
@@ -657,7 +1377,7 @@
       "caption": "The PFM-12 page."
     },
     "dst-users-guide-fig-pfm-12-event-tree": {
-      "figNumber": 83,
+      "figNumber": 173,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx",
@@ -665,23 +1385,47 @@
       "caption": "The PFM-12 event tree with Node 2 selected."
     },
     "dst-users-guide-fig-pfm-13-page": {
-      "figNumber": 84,
+      "figNumber": 174,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-13-page.png",
       "caption": "The PFM-13 page."
     },
+    "dst-users-guide-fig-pfm-13-missing-sources": {
+      "figNumber": 175,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "363-pfm-13.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-13-missing-sources.png",
+      "caption": "A PFM-13 location without a spillway crest or a cross section."
+    },
     "dst-users-guide-fig-pfm-13-event-tree": {
-      "figNumber": 85,
+      "figNumber": 176,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-13-event-tree.png",
       "caption": "The PFM-13 event tree with Node 2 selected."
     },
+    "dst-users-guide-fig-pfm-13-pool-independent": {
+      "figNumber": 177,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "363-pfm-13.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-13-pool-independent.png",
+      "caption": "The panel of a pool-independent node."
+    },
+    "dst-users-guide-fig-pfm-13-system-response": {
+      "figNumber": 178,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "363-pfm-13.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-13-system-response.png",
+      "caption": "The PFM-13 system response."
+    },
     "dst-users-guide-fig-pfm-17-page": {
-      "figNumber": 86,
+      "figNumber": 179,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx",
@@ -689,15 +1433,23 @@
       "caption": "The PFM-17 page."
     },
     "dst-users-guide-fig-pfm-17-event-tree": {
-      "figNumber": 87,
+      "figNumber": 180,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-17-event-tree.png",
       "caption": "The PFM-17 event tree with Node 2 selected."
     },
+    "dst-users-guide-fig-pfm-17-system-response": {
+      "figNumber": 181,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "364-pfm-17.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-17-system-response.png",
+      "caption": "The PFM-17 system response."
+    },
     "dst-users-guide-fig-pfm-18-page": {
-      "figNumber": 88,
+      "figNumber": 182,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx",
@@ -705,39 +1457,87 @@
       "caption": "The PFM-18 page."
     },
     "dst-users-guide-fig-pfm-18-event-tree": {
-      "figNumber": 89,
+      "figNumber": 183,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-18-event-tree.png",
       "caption": "The PFM-18 event tree with Node 2b selected."
     },
+    "dst-users-guide-fig-pfm-18-partly-mirrors": {
+      "figNumber": 184,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "365-pfm-18.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-18-partly-mirrors.png",
+      "caption": "A Branch b node that partly mirrors its Branch a node."
+    },
     "dst-users-guide-fig-pfm-20-page": {
-      "figNumber": 90,
+      "figNumber": 185,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-20-page.png",
       "caption": "The PFM-20 page."
     },
+    "dst-users-guide-fig-pfm-20-added-stage": {
+      "figNumber": 186,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "366-pfm-20.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-20-added-stage.png",
+      "caption": "A PFM-20 stage added between Top of Dam and Top of Dam + 10 ft."
+    },
     "dst-users-guide-fig-pfm-20-event-tree": {
-      "figNumber": 91,
+      "figNumber": 187,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-20-event-tree.png",
       "caption": "The PFM-20 event tree with Node 3b selected."
     },
+    "dst-users-guide-fig-pfm-20-mirrored-node": {
+      "figNumber": 188,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "366-pfm-20.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-20-mirrored-node.png",
+      "caption": "Node 3b mirroring Node 3a."
+    },
+    "dst-users-guide-fig-pfm-20-system-response": {
+      "figNumber": 189,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "366-pfm-20.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-20-system-response.png",
+      "caption": "The PFM-20 system response."
+    },
     "dst-users-guide-fig-pfm-21-page": {
-      "figNumber": 92,
+      "figNumber": 190,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-21-page.png",
       "caption": "The PFM-21 page for a gated spillway monolith."
     },
+    "dst-users-guide-fig-pfm-21-overrides": {
+      "figNumber": 191,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "367-pfm-21.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-21-overrides.png",
+      "caption": "The drain and bearing overrides with one parameter overridden."
+    },
+    "dst-users-guide-fig-pfm-21-system-response": {
+      "figNumber": 192,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "367-pfm-21.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-21-system-response.png",
+      "caption": "The PFM-21 system response."
+    },
     "dst-users-guide-fig-pfm-22-page": {
-      "figNumber": 93,
+      "figNumber": 193,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx",
@@ -745,15 +1545,23 @@
       "caption": "The PFM-22 page."
     },
     "dst-users-guide-fig-pfm-22-event-tree": {
-      "figNumber": 94,
+      "figNumber": 194,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-22-event-tree.png",
       "caption": "The PFM-22 event tree with Node 2 selected."
     },
+    "dst-users-guide-fig-pfm-22-system-response": {
+      "figNumber": 195,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "368-pfm-22.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-22-system-response.png",
+      "caption": "The system response of a PFM-22 location."
+    },
     "dst-users-guide-fig-pfm-23-page": {
-      "figNumber": 95,
+      "figNumber": 196,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx",
@@ -761,31 +1569,199 @@
       "caption": "The PFM-23 page."
     },
     "dst-users-guide-fig-pfm-23-event-tree": {
-      "figNumber": 96,
+      "figNumber": 197,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-23-event-tree.png",
       "caption": "The PFM-23 event tree with Node 2 selected."
     },
+    "dst-users-guide-fig-pfm-23-system-response": {
+      "figNumber": 198,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "369-pfm-23.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/pfm-23-system-response.png",
+      "caption": "The PFM-23 system response."
+    },
+    "dst-users-guide-fig-consequences-subnav": {
+      "figNumber": 199,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "400-consequences.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequences-subnav.png",
+      "caption": "The pages of the Consequences module."
+    },
     "dst-users-guide-fig-inundation-geometry-page": {
-      "figNumber": 97,
+      "figNumber": 200,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-page.png",
       "caption": "The Inundation Geometry page with the dam centerline selected."
     },
+    "dst-users-guide-fig-inundation-geometry-config-collapsed": {
+      "figNumber": 201,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-config-collapsed.png",
+      "caption": "The Model Configuration panel, collapsed."
+    },
+    "dst-users-guide-fig-inundation-geometry-map-toolbar": {
+      "figNumber": 202,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-map-toolbar.png",
+      "caption": "The map toolbar."
+    },
+    "dst-users-guide-fig-inundation-geometry-legend": {
+      "figNumber": 203,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-legend.png",
+      "caption": "The map legend on the Inundation Geometry page."
+    },
+    "dst-users-guide-fig-inundation-geometry-identify": {
+      "figNumber": 204,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-identify.png",
+      "caption": "The features under a point on the map, with the ground elevation."
+    },
+    "dst-users-guide-fig-inundation-geometry-structure-style": {
+      "figNumber": 205,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-structure-style.png",
+      "caption": "The style editor of the structure layer."
+    },
+    "dst-users-guide-fig-inundation-geometry-add-breakline": {
+      "figNumber": 206,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-add-breakline.png",
+      "caption": "The dialog for adding a breakline."
+    },
+    "dst-users-guide-fig-inundation-geometry-model-area-panel": {
+      "figNumber": 207,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-model-area-panel.png",
+      "caption": "The properties of the model area."
+    },
+    "dst-users-guide-fig-inundation-geometry-terrain-dialog": {
+      "figNumber": 208,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-terrain-dialog.png",
+      "caption": "The OpenTopography tab of the terrain dialog, replacing an existing terrain."
+    },
+    "dst-users-guide-fig-inundation-geometry-terrain-properties": {
+      "figNumber": 209,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-terrain-properties.png",
+      "caption": "The properties panel of a terrain."
+    },
+    "dst-users-guide-fig-inundation-geometry-terrain-extent-warning": {
+      "figNumber": 210,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-terrain-extent-warning.png",
+      "caption": "The warning when the model geometry extends past the terrain."
+    },
+    "dst-users-guide-fig-inundation-geometry-land-cover-dialog": {
+      "figNumber": 211,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-land-cover-dialog.png",
+      "caption": "The NLCD tab of the land cover dialog, replacing an existing land cover."
+    },
+    "dst-users-guide-fig-inundation-geometry-mannings-n": {
+      "figNumber": 212,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-mannings-n.png",
+      "caption": "The Manning's n by Land Cover Class dialog."
+    },
+    "dst-users-guide-fig-inundation-geometry-mesh-warnings": {
+      "figNumber": 213,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-mesh-warnings.png",
+      "caption": "The Mesh warnings card, with a warning shown on the map."
+    },
+    "dst-users-guide-fig-inundation-geometry-editing": {
+      "figNumber": 214,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-geometry-editing.png",
+      "caption": "A river centerline during an edit."
+    },
     "dst-users-guide-fig-inundation-analysis-page": {
-      "figNumber": 98,
+      "figNumber": 215,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-page.png",
       "caption": "The Inundation Analysis page with the dam boundary conditions open."
     },
+    "dst-users-guide-fig-inundation-analysis-edit-analysis": {
+      "figNumber": 216,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-edit-analysis.png",
+      "caption": "The Edit Analysis dialog."
+    },
+    "dst-users-guide-fig-inundation-analysis-dam-hydrograph": {
+      "figNumber": 217,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-dam-hydrograph.png",
+      "caption": "A dam boundary condition of type Hydrograph."
+    },
+    "dst-users-guide-fig-inundation-analysis-breach": {
+      "figNumber": 218,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-breach.png",
+      "caption": "The Breach tab of a 1D reservoir boundary condition."
+    },
+    "dst-users-guide-fig-inundation-analysis-breach-calculator": {
+      "figNumber": 219,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-breach-calculator.png",
+      "caption": "The Breach Calculator with the MacDonald-Langridge-Monopolis method selected."
+    },
+    "dst-users-guide-fig-inundation-analysis-model-area-bc": {
+      "figNumber": 220,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-model-area-bc.png",
+      "caption": "The boundary conditions of the model area."
+    },
     "dst-users-guide-fig-inundation-analysis-inflow-tabular": {
-      "figNumber": 99,
+      "figNumber": 221,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx",
@@ -793,7 +1769,7 @@
       "caption": "The Inflow tab with a tabular hydrograph for each loading level."
     },
     "dst-users-guide-fig-inundation-analysis-inflow-trapezoidal": {
-      "figNumber": 100,
+      "figNumber": 222,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx",
@@ -801,15 +1777,39 @@
       "caption": "The Inflow tab with a trapezoidal hydrograph for each loading level."
     },
     "dst-users-guide-fig-inundation-analysis-simulation-details": {
-      "figNumber": 101,
+      "figNumber": 223,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-simulation-details.png",
       "caption": "The simulation details of a completed analysis."
     },
+    "dst-users-guide-fig-inundation-analysis-results-legend": {
+      "figNumber": 224,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-results-legend.png",
+      "caption": "The Inundation Results group of the map legend."
+    },
+    "dst-users-guide-fig-inundation-analysis-readout": {
+      "figNumber": 225,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-readout.png",
+      "caption": "The maximum depth read at the pointer."
+    },
+    "dst-users-guide-fig-inundation-analysis-depth-player": {
+      "figNumber": 226,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/inundation-analysis-depth-player.png",
+      "caption": "The depth player."
+    },
     "dst-users-guide-fig-inundation-analysis-dam-results": {
-      "figNumber": 102,
+      "figNumber": 227,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx",
@@ -817,63 +1817,303 @@
       "caption": "The dam results of an analysis."
     },
     "dst-users-guide-fig-consequence-data-page": {
-      "figNumber": 103,
+      "figNumber": 228,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "403-consequence-data.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-page.png",
       "caption": "The Consequence Data page with the structure inventory selected."
     },
+    "dst-users-guide-fig-consequence-data-add-inventory": {
+      "figNumber": 229,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-add-inventory.png",
+      "caption": "The National Structure Inventory tab of the structure inventory dialog, replacing an existing inventory."
+    },
+    "dst-users-guide-fig-consequence-data-view-edits": {
+      "figNumber": 230,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-view-edits.png",
+      "caption": "The structure edits of an inventory."
+    },
+    "dst-users-guide-fig-consequence-data-edit-toolbar": {
+      "figNumber": 231,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-edit-toolbar.png",
+      "caption": "The map toolbar while structures are edited."
+    },
+    "dst-users-guide-fig-consequence-data-structure-attributes": {
+      "figNumber": 232,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-structure-attributes.png",
+      "caption": "A structure's attributes during a structure edit."
+    },
+    "dst-users-guide-fig-consequence-data-emergency-response": {
+      "figNumber": 233,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-emergency-response.png",
+      "caption": "The Emergency Response ratings."
+    },
+    "dst-users-guide-fig-consequence-data-nfz-draw-import": {
+      "figNumber": 234,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-nfz-draw-import.png",
+      "caption": "The Draw on Map and Import a File tabs of the non-failure hazard zone dialog."
+    },
+    "dst-users-guide-fig-consequence-data-nfz-result": {
+      "figNumber": 235,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "403-consequence-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-data-nfz-result.png",
+      "caption": "The Inundation Result tab of the non-failure hazard zone dialog, replacing an existing zone."
+    },
     "dst-users-guide-fig-consequence-analysis-page": {
-      "figNumber": 104,
+      "figNumber": 236,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "404-consequence-analysis.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-page.png",
       "caption": "The Consequence Analysis page."
     },
+    "dst-users-guide-fig-consequence-analysis-advanced-notice": {
+      "figNumber": 237,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "404-consequence-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-advanced-notice.png",
+      "caption": "The advanced notice of each analysis, with one analysis's loading levels listed."
+    },
+    "dst-users-guide-fig-consequence-analysis-run-details": {
+      "figNumber": 238,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "404-consequence-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-run-details.png",
+      "caption": "The details of a loading level's consequence simulation."
+    },
+    "dst-users-guide-fig-consequence-analysis-cannot-run-yet": {
+      "figNumber": 239,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "404-consequence-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-cannot-run-yet.png",
+      "caption": "The Run panel when an input is missing."
+    },
+    "dst-users-guide-fig-consequence-analysis-unavailable-choice": {
+      "figNumber": 240,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "404-consequence-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-unavailable-choice.png",
+      "caption": "The reason a hazard occurrence choice is unavailable."
+    },
+    "dst-users-guide-fig-consequence-analysis-run-all-unavailable": {
+      "figNumber": 241,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "404-consequence-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/consequence-analysis-run-all-unavailable.png",
+      "caption": "The reason Run all is unavailable."
+    },
     "dst-users-guide-fig-results-map-page": {
-      "figNumber": 105,
+      "figNumber": 242,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "405-results-map.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-map-page.png",
       "caption": "The Results Map page with a structure selected."
     },
+    "dst-users-guide-fig-results-map-dam-panel": {
+      "figNumber": 243,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "405-results-map.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-map-dam-panel.png",
+      "caption": "The dam panel of a loading level."
+    },
+    "dst-users-guide-fig-results-map-arrival-legend": {
+      "figNumber": 244,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "405-results-map.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-map-arrival-legend.png",
+      "caption": "The arrival time legend of a loading level."
+    },
+    "dst-users-guide-fig-results-map-structures-tray": {
+      "figNumber": 245,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "405-results-map.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-map-structures-tray.png",
+      "caption": "The Structures tray, ordered by arrival time."
+    },
     "dst-users-guide-fig-results-data-page": {
-      "figNumber": 106,
+      "figNumber": 246,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "406-results-data.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-page.png",
       "caption": "The Results Data page for one function and loading level."
     },
+    "dst-users-guide-fig-results-data-add-function": {
+      "figNumber": 247,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "406-results-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-add-function.png",
+      "caption": "The Add a Function Entered as Tables dialog."
+    },
+    "dst-users-guide-fig-results-data-non-fail": {
+      "figNumber": 248,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "406-results-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-non-fail.png",
+      "caption": "The Non-fail option on the function cards."
+    },
+    "dst-users-guide-fig-results-data-tables": {
+      "figNumber": 249,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "406-results-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-tables.png",
+      "caption": "The table of a consequence function."
+    },
+    "dst-users-guide-fig-results-data-graph-notes": {
+      "figNumber": 250,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "406-results-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-graph-notes.png",
+      "caption": "The notes under the graphs of a function."
+    },
+    "dst-users-guide-fig-results-data-plots": {
+      "figNumber": 251,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "406-results-data.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/results-data-plots.png",
+      "caption": "The Plots tab of a loading level."
+    },
+    "dst-users-guide-fig-risk-analysis-module-pages": {
+      "figNumber": 252,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "500-risk-analysis.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-analysis-module-pages.png",
+      "caption": "The Risk Analysis module and its two pages."
+    },
     "dst-users-guide-fig-risk-setup-page": {
-      "figNumber": 107,
+      "figNumber": 253,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "501-risk-analysis-setup.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-setup-page.png",
       "caption": "The Risk Analysis Setup page."
     },
+    "dst-users-guide-fig-risk-analysis-setup-srp-preview": {
+      "figNumber": 254,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "501-risk-analysis-setup.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-setup-srp-preview.png",
+      "caption": "The System Response Preview of a failure mode."
+    },
+    "dst-users-guide-fig-risk-analysis-setup-non-failure-info": {
+      "figNumber": 255,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "501-risk-analysis-setup.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-setup-non-failure-info.png",
+      "caption": "How the non-failure consequences are used."
+    },
     "dst-users-guide-fig-risk-results-page": {
-      "figNumber": 108,
+      "figNumber": 256,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "502-risk-analysis-results.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-results-page.png",
       "caption": "The Risk Analysis Results page."
     },
+    "dst-users-guide-fig-risk-analysis-results-individual-risk": {
+      "figNumber": 257,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "502-risk-analysis-results.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-results-individual-risk.png",
+      "caption": "The calculation of the individual risk."
+    },
+    "dst-users-guide-fig-risk-analysis-results-economic": {
+      "figNumber": 258,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "502-risk-analysis-results.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-results-economic.png",
+      "caption": "The Societal Excess Economic Risk section."
+    },
+    "dst-users-guide-fig-risk-analysis-results-total": {
+      "figNumber": 259,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "502-risk-analysis-results.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/risk-results-total.png",
+      "caption": "The Total Risk section."
+    },
     "dst-users-guide-fig-major-findings-risk-characterization": {
-      "figNumber": 109,
+      "figNumber": 260,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "600-major-findings.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/major-findings-risk-characterization.png",
       "caption": "The Risk Characterization page with the What to consider prompts open."
     },
+    "dst-users-guide-fig-risk-characterization-empty": {
+      "figNumber": 261,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "601-risk-characterization.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/major-findings-risk-characterization-empty.png",
+      "caption": "An empty Risk Characterization page."
+    },
+    "dst-users-guide-fig-major-uncertainties-page": {
+      "figNumber": 262,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "602-major-uncertainties.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/major-findings-major-uncertainties.png",
+      "caption": "The Major Uncertainties page with the What to consider prompts open."
+    },
+    "dst-users-guide-fig-summary-of-findings-page": {
+      "figNumber": 263,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "603-summary-of-findings.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/major-findings-summary-of-findings.png",
+      "caption": "The Summary of Findings page with the What to consider prompts open."
+    },
+    "dst-users-guide-fig-recommendations-empty": {
+      "figNumber": 264,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "604-recommendations.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/major-findings-recommendations-empty.png",
+      "caption": "An empty Recommendations page, with no verification badge."
+    },
     "dst-users-guide-fig-review-levels-page": {
-      "figNumber": 110,
+      "figNumber": 265,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
@@ -881,23 +2121,79 @@
       "caption": "The Review Levels page during the Level 1 review period."
     },
     "dst-users-guide-fig-review-level-comments": {
-      "figNumber": 111,
+      "figNumber": 266,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-level-comments.png",
       "caption": "A review level during its review period, seen by the review lead."
     },
+    "dst-users-guide-fig-review-pending-level": {
+      "figNumber": 267,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-pending-level.png",
+      "caption": "A review level waiting for its review period."
+    },
+    "dst-users-guide-fig-review-team-dialog": {
+      "figNumber": 268,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-team-dialog.png",
+      "caption": "The Review Team dialog of a level waiting for its review period."
+    },
+    "dst-users-guide-fig-review-mark-unresponsive": {
+      "figNumber": 269,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-mark-unresponsive.png",
+      "caption": "Marking a reviewer Unresponsive."
+    },
+    "dst-users-guide-fig-review-export-comments": {
+      "figNumber": 270,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-export-comments.png",
+      "caption": "The Export Comments dialog."
+    },
+    "dst-users-guide-fig-review-import-comments": {
+      "figNumber": 271,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-import-comments.png",
+      "caption": "The Import Comments dialog."
+    },
+    "dst-users-guide-fig-review-import-preview": {
+      "figNumber": 272,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-import-preview.png",
+      "caption": "The Preview Import step, with a warning and an error."
+    },
     "dst-users-guide-fig-review-new-comment-panel": {
-      "figNumber": 112,
+      "figNumber": 273,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-new-comment-panel.png",
       "caption": "The New Comment panel."
     },
+    "dst-users-guide-fig-review-end-review-period": {
+      "figNumber": 274,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-end-review-period-dialog.png",
+      "caption": "The End Review Period confirmation."
+    },
     "dst-users-guide-fig-review-resolution-strip": {
-      "figNumber": 113,
+      "figNumber": 275,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
@@ -905,7 +2201,7 @@
       "caption": "The resolution strip, ready for backcheck."
     },
     "dst-users-guide-fig-review-comment-team-response": {
-      "figNumber": 114,
+      "figNumber": 276,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
@@ -913,20 +2209,36 @@
       "caption": "Responding to a comment."
     },
     "dst-users-guide-fig-review-comment-backcheck": {
-      "figNumber": 115,
+      "figNumber": 277,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-comment-backcheck.png",
       "caption": "Backchecking a team response."
     },
+    "dst-users-guide-fig-review-lead-actions": {
+      "figNumber": 278,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-lead-actions.png",
+      "caption": "The Review Lead Actions box on another reviewer's comment."
+    },
     "dst-users-guide-fig-review-decision-panel": {
-      "figNumber": 116,
+      "figNumber": 279,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx",
       "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-decision-panel.png",
       "caption": "The Official Review Decision panel."
+    },
+    "dst-users-guide-fig-review-reject-dialog": {
+      "figNumber": 280,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "700-review.mdx",
+      "src": "figures/web-applications/dst/users-guide/v1.0/figures/review-reject-dialog.png",
+      "caption": "The Reject Review dialog."
     }
   },
   "tables": {
@@ -990,205 +2302,205 @@
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx"
     },
-    "dst-users-guide-table-working-in-dst-readiness-statuses": {
+    "dst-users-guide-table-working-in-dst-table-toolbar-buttons": {
       "tableNumber": 11,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx"
     },
-    "dst-users-guide-table-working-in-dst-input-lock": {
+    "dst-users-guide-table-working-in-dst-chart-buttons": {
       "tableNumber": 12,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "040-working-in-dst.mdx"
     },
-    "dst-users-guide-table-screening-information-overview-regions": {
+    "dst-users-guide-table-working-in-dst-readiness-statuses": {
       "tableNumber": 13,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx"
+    },
+    "dst-users-guide-table-working-in-dst-input-lock": {
+      "tableNumber": 14,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "040-working-in-dst.mdx"
+    },
+    "dst-users-guide-table-screening-information-overview-regions": {
+      "tableNumber": 15,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "101-overview.mdx"
     },
     "dst-users-guide-table-screening-information-details-inputs": {
-      "tableNumber": 14,
+      "tableNumber": 16,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "101-overview.mdx"
     },
     "dst-users-guide-table-screening-information-dam-data-regions": {
-      "tableNumber": 15,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "102-dam-data.mdx"
-    },
-    "dst-users-guide-table-screening-information-dam-data-general": {
-      "tableNumber": 16,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "102-dam-data.mdx"
-    },
-    "dst-users-guide-table-screening-information-dam-data-types": {
       "tableNumber": 17,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-dam-data-physical": {
+    "dst-users-guide-table-screening-information-dam-data-general": {
       "tableNumber": 18,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-dam-data-elevations": {
+    "dst-users-guide-table-screening-information-dam-data-types": {
       "tableNumber": 19,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-dam-data-reservoir": {
+    "dst-users-guide-table-screening-information-dam-data-physical": {
       "tableNumber": 20,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-dam-data-messages": {
+    "dst-users-guide-table-screening-information-dam-data-elevations": {
       "tableNumber": 21,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-operational-data-regions": {
+    "dst-users-guide-table-screening-information-dam-data-reservoir": {
       "tableNumber": 22,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "103-operational-data.mdx"
+      "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-operational-data-storage": {
+    "dst-users-guide-table-screening-information-dam-data-messages": {
       "tableNumber": 23,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "103-operational-data.mdx"
+      "docId": "102-dam-data.mdx"
     },
-    "dst-users-guide-table-screening-information-operational-data-outflow": {
+    "dst-users-guide-table-screening-information-operational-data-regions": {
       "tableNumber": 24,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "103-operational-data.mdx"
     },
-    "dst-users-guide-table-screening-information-operational-data-tailwater": {
+    "dst-users-guide-table-screening-information-operational-data-storage": {
       "tableNumber": 25,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "103-operational-data.mdx"
     },
-    "dst-users-guide-table-screening-information-operational-data-messages": {
+    "dst-users-guide-table-screening-information-operational-data-outflow": {
       "tableNumber": 26,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "103-operational-data.mdx"
     },
-    "dst-users-guide-table-screening-information-management-regions": {
+    "dst-users-guide-table-screening-information-operational-data-tailwater": {
       "tableNumber": 27,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "103-operational-data.mdx"
+    },
+    "dst-users-guide-table-screening-information-operational-data-messages": {
+      "tableNumber": 28,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "103-operational-data.mdx"
+    },
+    "dst-users-guide-table-screening-information-management-regions": {
+      "tableNumber": 29,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "104-screening-management.mdx"
     },
     "dst-users-guide-table-screening-information-activity-regions": {
-      "tableNumber": 28,
+      "tableNumber": 30,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "105-screening-activity.mdx"
     },
     "dst-users-guide-table-documents-regions": {
-      "tableNumber": 29,
+      "tableNumber": 31,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx"
     },
     "dst-users-guide-table-documents-file-types": {
-      "tableNumber": 30,
+      "tableNumber": 32,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "150-documents.mdx"
     },
     "dst-users-guide-table-hazards-flood-hazard-regions": {
-      "tableNumber": 31,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "201-flood-hazard.mdx"
-    },
-    "dst-users-guide-table-hazards-flood-hazard-inputs": {
-      "tableNumber": 32,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "201-flood-hazard.mdx"
-    },
-    "dst-users-guide-table-hazards-flood-hazard-messages": {
       "tableNumber": 33,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "201-flood-hazard.mdx"
     },
-    "dst-users-guide-table-hazards-stage-duration-regions": {
+    "dst-users-guide-table-hazards-flood-hazard-inputs": {
       "tableNumber": 34,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "202-stage-duration.mdx"
+      "docId": "201-flood-hazard.mdx"
     },
-    "dst-users-guide-table-hazards-stage-duration-inputs": {
+    "dst-users-guide-table-hazards-flood-hazard-messages": {
       "tableNumber": 35,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "202-stage-duration.mdx"
+      "docId": "201-flood-hazard.mdx"
     },
-    "dst-users-guide-table-hazards-stage-duration-messages": {
+    "dst-users-guide-table-hazards-stage-duration-regions": {
       "tableNumber": 36,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "202-stage-duration.mdx"
     },
-    "dst-users-guide-table-hazards-seismic-hazard-regions": {
+    "dst-users-guide-table-hazards-stage-duration-inputs": {
       "tableNumber": 37,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "203-seismic-hazard.mdx"
+      "docId": "202-stage-duration.mdx"
     },
-    "dst-users-guide-table-hazards-seismic-hazard-inputs": {
+    "dst-users-guide-table-hazards-stage-duration-messages": {
       "tableNumber": 38,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "203-seismic-hazard.mdx"
+      "docId": "202-stage-duration.mdx"
     },
-    "dst-users-guide-table-hazards-seismic-hazard-messages": {
+    "dst-users-guide-table-hazards-seismic-hazard-regions": {
       "tableNumber": 39,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "203-seismic-hazard.mdx"
     },
-    "dst-users-guide-table-dam-information-page-regions": {
+    "dst-users-guide-table-hazards-seismic-hazard-inputs": {
       "tableNumber": 40,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "310-dam-information.mdx"
+      "docId": "203-seismic-hazard.mdx"
     },
-    "dst-users-guide-table-dam-information-sections-by-dam-type": {
+    "dst-users-guide-table-hazards-seismic-hazard-messages": {
       "tableNumber": 41,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "310-dam-information.mdx"
+      "docId": "203-seismic-hazard.mdx"
     },
-    "dst-users-guide-table-dam-information-feature-inputs": {
+    "dst-users-guide-table-dam-information-sections-by-dam-type": {
       "tableNumber": 42,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx"
     },
-    "dst-users-guide-table-dam-information-material-inputs": {
+    "dst-users-guide-table-dam-information-feature-inputs": {
       "tableNumber": 43,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx"
     },
-    "dst-users-guide-table-dam-information-unit-weight-inputs": {
+    "dst-users-guide-table-dam-information-material-inputs": {
       "tableNumber": 44,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
@@ -1200,181 +2512,181 @@
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "310-dam-information.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-methods": {
+    "dst-users-guide-table-dam-information-messages": {
       "tableNumber": 46,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "311-cross-section-editors.mdx"
+      "docId": "310-dam-information.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-canvas-controls": {
+    "dst-users-guide-table-cross-section-editors-methods": {
       "tableNumber": 47,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-keys": {
+    "dst-users-guide-table-cross-section-editors-canvas-controls": {
       "tableNumber": 48,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-embankment-regions": {
+    "dst-users-guide-table-cross-section-editors-keys": {
       "tableNumber": 49,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-embankment-inputs": {
+    "dst-users-guide-table-cross-section-editors-embankment-regions": {
       "tableNumber": 50,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-generator-inputs": {
+    "dst-users-guide-table-cross-section-editors-embankment-inputs": {
       "tableNumber": 51,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-embankment-messages": {
+    "dst-users-guide-table-cross-section-editors-generator-inputs": {
       "tableNumber": 52,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-concrete-regions": {
+    "dst-users-guide-table-cross-section-editors-embankment-messages": {
       "tableNumber": 53,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-concrete-inputs": {
+    "dst-users-guide-table-cross-section-editors-concrete-regions": {
       "tableNumber": 54,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-cross-section-editors-concrete-messages": {
+    "dst-users-guide-table-cross-section-editors-concrete-inputs": {
       "tableNumber": 55,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-failure-mode-screening-and-selection-screening-regions": {
+    "dst-users-guide-table-cross-section-editors-concrete-messages": {
       "tableNumber": 56,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "320-failure-mode-screening.mdx"
+      "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-table-failure-mode-screening-and-selection-questions": {
+    "dst-users-guide-table-failure-mode-screening-and-selection-screening-regions": {
       "tableNumber": 57,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "320-failure-mode-screening.mdx"
     },
-    "dst-users-guide-table-failure-mode-screening-and-selection-selection-regions": {
+    "dst-users-guide-table-failure-mode-screening-and-selection-questions": {
       "tableNumber": 58,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "330-failure-mode-selection.mdx"
+      "docId": "320-failure-mode-screening.mdx"
     },
-    "dst-users-guide-table-failure-mode-screening-and-selection-recommendations": {
+    "dst-users-guide-table-failure-mode-screening-and-selection-selection-regions": {
       "tableNumber": 59,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "330-failure-mode-selection.mdx"
     },
-    "dst-users-guide-table-failure-mode-selection-statuses": {
+    "dst-users-guide-table-failure-mode-screening-and-selection-recommendations": {
       "tableNumber": 60,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "330-failure-mode-selection.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-page-regions": {
+    "dst-users-guide-table-failure-mode-selection-statuses": {
       "tableNumber": 61,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "340-failure-mode-evaluation.mdx"
+      "docId": "330-failure-mode-selection.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-table-columns": {
+    "dst-users-guide-table-failure-mode-evaluation-page-regions": {
       "tableNumber": 62,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "340-failure-mode-evaluation.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-row-menu": {
+    "dst-users-guide-table-failure-mode-evaluation-table-columns": {
       "tableNumber": 63,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "340-failure-mode-evaluation.mdx"
+    },
+    "dst-users-guide-table-failure-mode-evaluation-row-menu": {
+      "tableNumber": 64,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "341-locations.mdx"
     },
     "dst-users-guide-table-failure-mode-evaluation-toolbar-inputs": {
-      "tableNumber": 64,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "342-failure-mode-pages.mdx"
-    },
-    "dst-users-guide-table-failure-mode-evaluation-summary-sections": {
       "tableNumber": 65,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "342-failure-mode-pages.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-system-response-regions": {
+    "dst-users-guide-table-failure-mode-evaluation-summary-sections": {
       "tableNumber": 66,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "343-system-response.mdx"
+      "docId": "342-failure-mode-pages.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-nodal-inputs": {
+    "dst-users-guide-table-failure-mode-evaluation-system-response-regions": {
       "tableNumber": 67,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-currency": {
+    "dst-users-guide-table-failure-mode-evaluation-nodal-inputs": {
       "tableNumber": 68,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-user-srp-inputs": {
+    "dst-users-guide-table-failure-mode-evaluation-currency": {
       "tableNumber": 69,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-event-tree-stages": {
+    "dst-users-guide-table-failure-mode-evaluation-user-srp-inputs": {
       "tableNumber": 70,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "344-event-trees.mdx"
+      "docId": "343-system-response.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-event-tree-regions": {
+    "dst-users-guide-table-failure-mode-evaluation-event-tree-stages": {
       "tableNumber": 71,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-node-inputs": {
+    "dst-users-guide-table-failure-mode-evaluation-event-tree-regions": {
       "tableNumber": 72,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx"
     },
-    "dst-users-guide-table-failure-mode-evaluation-event-tree-messages": {
+    "dst-users-guide-table-failure-mode-evaluation-node-inputs": {
       "tableNumber": 73,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx"
     },
-    "dst-users-guide-table-pfm-01-regions": {
+    "dst-users-guide-table-failure-mode-evaluation-event-tree-messages": {
       "tableNumber": 74,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "351-pfm-01.mdx"
+      "docId": "344-event-trees.mdx"
     },
-    "dst-users-guide-table-pfm-01-toolbar-inputs": {
+    "dst-users-guide-table-pfm-01-regions": {
       "tableNumber": 75,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
@@ -1416,920 +2728,728 @@
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "352-pfm-02.mdx"
     },
-    "dst-users-guide-table-pfm-02-toolbar-inputs": {
+    "dst-users-guide-table-pfm-02-inputs": {
       "tableNumber": 82,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "352-pfm-02.mdx"
     },
-    "dst-users-guide-table-pfm-02-inputs": {
+    "dst-users-guide-table-pfm-02-nodes": {
       "tableNumber": 83,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "352-pfm-02.mdx"
     },
-    "dst-users-guide-table-pfm-02-nodes": {
+    "dst-users-guide-table-pfm-02-messages": {
       "tableNumber": 84,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "352-pfm-02.mdx"
     },
-    "dst-users-guide-table-pfm-02-messages": {
-      "tableNumber": 85,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "352-pfm-02.mdx"
-    },
     "dst-users-guide-table-pfm-03-regions": {
-      "tableNumber": 86,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "353-pfm-03.mdx"
-    },
-    "dst-users-guide-table-pfm-03-toolbar-inputs": {
-      "tableNumber": 87,
+      "tableNumber": 85,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "353-pfm-03.mdx"
     },
     "dst-users-guide-table-pfm-03-inputs": {
-      "tableNumber": 88,
+      "tableNumber": 86,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "353-pfm-03.mdx"
     },
     "dst-users-guide-table-pfm-03-nodes": {
-      "tableNumber": 89,
+      "tableNumber": 87,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "353-pfm-03.mdx"
     },
     "dst-users-guide-table-pfm-03-messages": {
-      "tableNumber": 90,
+      "tableNumber": 88,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "353-pfm-03.mdx"
     },
     "dst-users-guide-table-pfm-04-regions": {
-      "tableNumber": 91,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "354-pfm-04.mdx"
-    },
-    "dst-users-guide-table-pfm-04-toolbar-inputs": {
-      "tableNumber": 92,
+      "tableNumber": 89,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx"
     },
     "dst-users-guide-table-pfm-04-inputs": {
-      "tableNumber": 93,
+      "tableNumber": 90,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx"
     },
     "dst-users-guide-table-pfm-04-overrides": {
-      "tableNumber": 94,
+      "tableNumber": 91,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx"
     },
     "dst-users-guide-table-pfm-04-nodes": {
-      "tableNumber": 95,
+      "tableNumber": 92,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx"
     },
     "dst-users-guide-table-pfm-04-messages": {
-      "tableNumber": 96,
+      "tableNumber": 93,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "354-pfm-04.mdx"
     },
     "dst-users-guide-table-pfm-05-regions": {
-      "tableNumber": 97,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "355-pfm-05.mdx"
-    },
-    "dst-users-guide-table-pfm-05-toolbar-inputs": {
-      "tableNumber": 98,
+      "tableNumber": 94,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-construction": {
-      "tableNumber": 99,
+      "tableNumber": 95,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-pathway": {
-      "tableNumber": 100,
+      "tableNumber": 96,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-overrides": {
-      "tableNumber": 101,
+      "tableNumber": 97,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-nodes": {
-      "tableNumber": 102,
+      "tableNumber": 98,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-unknowns": {
-      "tableNumber": 103,
+      "tableNumber": 99,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-05-messages": {
-      "tableNumber": 104,
+      "tableNumber": 100,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "355-pfm-05.mdx"
     },
     "dst-users-guide-table-pfm-06-regions": {
-      "tableNumber": 105,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "356-pfm-06.mdx"
-    },
-    "dst-users-guide-table-pfm-06-toolbar-inputs": {
-      "tableNumber": 106,
+      "tableNumber": 101,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-inputs": {
-      "tableNumber": 107,
+      "tableNumber": 102,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-readings": {
-      "tableNumber": 108,
+      "tableNumber": 103,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-overrides": {
-      "tableNumber": 109,
+      "tableNumber": 104,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-nodes": {
-      "tableNumber": 110,
+      "tableNumber": 105,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-unknowns": {
-      "tableNumber": 111,
+      "tableNumber": 106,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-06-messages": {
-      "tableNumber": 112,
+      "tableNumber": 107,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "356-pfm-06.mdx"
     },
     "dst-users-guide-table-pfm-07-regions": {
-      "tableNumber": 113,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "357-pfm-07.mdx"
-    },
-    "dst-users-guide-table-pfm-07-toolbar-inputs": {
-      "tableNumber": 114,
+      "tableNumber": 108,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-07-inputs": {
-      "tableNumber": 115,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "357-pfm-07.mdx"
-    },
-    "dst-users-guide-table-pfm-07-readings": {
-      "tableNumber": 116,
+      "tableNumber": 109,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-07-overrides": {
-      "tableNumber": 117,
+      "tableNumber": 110,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-07-nodes": {
-      "tableNumber": 118,
+      "tableNumber": 111,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-07-unknowns": {
-      "tableNumber": 119,
+      "tableNumber": 112,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-07-messages": {
-      "tableNumber": 120,
+      "tableNumber": 113,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "357-pfm-07.mdx"
     },
     "dst-users-guide-table-pfm-08-regions": {
-      "tableNumber": 121,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "358-pfm-08.mdx"
-    },
-    "dst-users-guide-table-pfm-08-toolbar-inputs": {
-      "tableNumber": 122,
+      "tableNumber": 114,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "358-pfm-08.mdx"
     },
     "dst-users-guide-table-pfm-08-inputs": {
-      "tableNumber": 123,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "358-pfm-08.mdx"
-    },
-    "dst-users-guide-table-pfm-08-readings": {
-      "tableNumber": 124,
+      "tableNumber": 115,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "358-pfm-08.mdx"
     },
     "dst-users-guide-table-pfm-08-nodes": {
-      "tableNumber": 125,
+      "tableNumber": 116,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "358-pfm-08.mdx"
     },
     "dst-users-guide-table-pfm-08-messages": {
-      "tableNumber": 126,
+      "tableNumber": 117,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "358-pfm-08.mdx"
     },
     "dst-users-guide-table-pfm-09-regions": {
-      "tableNumber": 127,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "359-pfm-09.mdx"
-    },
-    "dst-users-guide-table-pfm-09-toolbar-inputs": {
-      "tableNumber": 128,
+      "tableNumber": 118,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "359-pfm-09.mdx"
     },
     "dst-users-guide-table-pfm-09-inputs": {
-      "tableNumber": 129,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "359-pfm-09.mdx"
-    },
-    "dst-users-guide-table-pfm-09-readings": {
-      "tableNumber": 130,
+      "tableNumber": 119,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "359-pfm-09.mdx"
     },
     "dst-users-guide-table-pfm-09-nodes": {
-      "tableNumber": 131,
+      "tableNumber": 120,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "359-pfm-09.mdx"
     },
     "dst-users-guide-table-pfm-09-messages": {
-      "tableNumber": 132,
+      "tableNumber": 121,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "359-pfm-09.mdx"
     },
     "dst-users-guide-table-pfm-10-regions": {
-      "tableNumber": 133,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "360-pfm-10.mdx"
-    },
-    "dst-users-guide-table-pfm-10-toolbar-inputs": {
-      "tableNumber": 134,
+      "tableNumber": 122,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-features": {
-      "tableNumber": 135,
+      "tableNumber": 123,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-continuity": {
-      "tableNumber": 136,
+      "tableNumber": 124,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-sand": {
-      "tableNumber": 137,
+      "tableNumber": 125,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-sand-overrides": {
-      "tableNumber": 138,
+      "tableNumber": 126,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-confining": {
-      "tableNumber": 139,
+      "tableNumber": 127,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-upstream": {
-      "tableNumber": 140,
+      "tableNumber": 128,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-observed": {
-      "tableNumber": 141,
+      "tableNumber": 129,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-nodes": {
-      "tableNumber": 142,
+      "tableNumber": 130,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-unknowns": {
-      "tableNumber": 143,
+      "tableNumber": 131,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-10-messages": {
-      "tableNumber": 144,
+      "tableNumber": 132,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "360-pfm-10.mdx"
     },
     "dst-users-guide-table-pfm-11-regions": {
-      "tableNumber": 145,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "361-pfm-11.mdx"
-    },
-    "dst-users-guide-table-pfm-11-toolbar-inputs": {
-      "tableNumber": 146,
+      "tableNumber": 133,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx"
     },
     "dst-users-guide-table-pfm-11-default-stages": {
-      "tableNumber": 147,
+      "tableNumber": 134,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx"
     },
     "dst-users-guide-table-pfm-11-nodes": {
-      "tableNumber": 148,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "361-pfm-11.mdx"
-    },
-    "dst-users-guide-table-pfm-11-results": {
-      "tableNumber": 149,
+      "tableNumber": 135,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx"
     },
     "dst-users-guide-table-pfm-11-messages": {
-      "tableNumber": 150,
+      "tableNumber": 136,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "361-pfm-11.mdx"
     },
     "dst-users-guide-table-pfm-12-regions": {
-      "tableNumber": 151,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "362-pfm-12.mdx"
-    },
-    "dst-users-guide-table-pfm-12-toolbar-inputs": {
-      "tableNumber": 152,
+      "tableNumber": 137,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx"
     },
     "dst-users-guide-table-pfm-12-default-stages": {
-      "tableNumber": 153,
+      "tableNumber": 138,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx"
     },
     "dst-users-guide-table-pfm-12-nodes": {
-      "tableNumber": 154,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "362-pfm-12.mdx"
-    },
-    "dst-users-guide-table-pfm-12-results": {
-      "tableNumber": 155,
+      "tableNumber": 139,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx"
     },
     "dst-users-guide-table-pfm-12-messages": {
-      "tableNumber": 156,
+      "tableNumber": 140,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "362-pfm-12.mdx"
     },
     "dst-users-guide-table-pfm-13-regions": {
-      "tableNumber": 157,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "363-pfm-13.mdx"
-    },
-    "dst-users-guide-table-pfm-13-toolbar-inputs": {
-      "tableNumber": 158,
+      "tableNumber": 141,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx"
     },
     "dst-users-guide-table-pfm-13-default-stages": {
-      "tableNumber": 159,
+      "tableNumber": 142,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx"
     },
     "dst-users-guide-table-pfm-13-nodes": {
-      "tableNumber": 160,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "363-pfm-13.mdx"
-    },
-    "dst-users-guide-table-pfm-13-results": {
-      "tableNumber": 161,
+      "tableNumber": 143,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx"
     },
     "dst-users-guide-table-pfm-13-messages": {
-      "tableNumber": 162,
+      "tableNumber": 144,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "363-pfm-13.mdx"
     },
     "dst-users-guide-table-pfm-17-regions": {
-      "tableNumber": 163,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "364-pfm-17.mdx"
-    },
-    "dst-users-guide-table-pfm-17-toolbar-inputs": {
-      "tableNumber": 164,
+      "tableNumber": 145,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx"
     },
     "dst-users-guide-table-pfm-17-default-stages": {
-      "tableNumber": 165,
+      "tableNumber": 146,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx"
     },
     "dst-users-guide-table-pfm-17-nodes": {
-      "tableNumber": 166,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "364-pfm-17.mdx"
-    },
-    "dst-users-guide-table-pfm-17-results": {
-      "tableNumber": 167,
+      "tableNumber": 147,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx"
     },
     "dst-users-guide-table-pfm-17-messages": {
-      "tableNumber": 168,
+      "tableNumber": 148,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "364-pfm-17.mdx"
     },
     "dst-users-guide-table-pfm-18-regions": {
-      "tableNumber": 169,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "365-pfm-18.mdx"
-    },
-    "dst-users-guide-table-pfm-18-toolbar-inputs": {
-      "tableNumber": 170,
+      "tableNumber": 149,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx"
     },
     "dst-users-guide-table-pfm-18-default-stages": {
-      "tableNumber": 171,
+      "tableNumber": 150,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx"
     },
     "dst-users-guide-table-pfm-18-nodes": {
-      "tableNumber": 172,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "365-pfm-18.mdx"
-    },
-    "dst-users-guide-table-pfm-18-results": {
-      "tableNumber": 173,
+      "tableNumber": 151,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx"
     },
     "dst-users-guide-table-pfm-18-messages": {
-      "tableNumber": 174,
+      "tableNumber": 152,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "365-pfm-18.mdx"
     },
     "dst-users-guide-table-pfm-20-regions": {
-      "tableNumber": 175,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "366-pfm-20.mdx"
-    },
-    "dst-users-guide-table-pfm-20-toolbar-inputs": {
-      "tableNumber": 176,
+      "tableNumber": 153,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx"
     },
     "dst-users-guide-table-pfm-20-default-stages": {
-      "tableNumber": 177,
+      "tableNumber": 154,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx"
     },
     "dst-users-guide-table-pfm-20-nodes": {
-      "tableNumber": 178,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "366-pfm-20.mdx"
-    },
-    "dst-users-guide-table-pfm-20-results": {
-      "tableNumber": 179,
+      "tableNumber": 155,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx"
     },
     "dst-users-guide-table-pfm-20-messages": {
-      "tableNumber": 180,
+      "tableNumber": 156,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "366-pfm-20.mdx"
     },
     "dst-users-guide-table-pfm-21-regions": {
-      "tableNumber": 181,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "367-pfm-21.mdx"
-    },
-    "dst-users-guide-table-pfm-21-toolbar-inputs": {
-      "tableNumber": 182,
+      "tableNumber": 157,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx"
     },
     "dst-users-guide-table-pfm-21-loading": {
-      "tableNumber": 183,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "367-pfm-21.mdx"
-    },
-    "dst-users-guide-table-pfm-21-readings": {
-      "tableNumber": 184,
+      "tableNumber": 158,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx"
     },
     "dst-users-guide-table-pfm-21-foundation": {
-      "tableNumber": 185,
+      "tableNumber": 159,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx"
     },
     "dst-users-guide-table-pfm-21-overrides": {
-      "tableNumber": 186,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "367-pfm-21.mdx"
-    },
-    "dst-users-guide-table-pfm-21-nodes": {
-      "tableNumber": 187,
+      "tableNumber": 160,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx"
     },
     "dst-users-guide-table-pfm-21-messages": {
-      "tableNumber": 188,
+      "tableNumber": 161,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "367-pfm-21.mdx"
     },
     "dst-users-guide-table-pfm-22-regions": {
-      "tableNumber": 189,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "368-pfm-22.mdx"
-    },
-    "dst-users-guide-table-pfm-22-toolbar-inputs": {
-      "tableNumber": 190,
+      "tableNumber": 162,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx"
     },
     "dst-users-guide-table-pfm-22-default-stages": {
-      "tableNumber": 191,
+      "tableNumber": 163,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx"
     },
     "dst-users-guide-table-pfm-22-nodes": {
-      "tableNumber": 192,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "368-pfm-22.mdx"
-    },
-    "dst-users-guide-table-pfm-22-results": {
-      "tableNumber": 193,
+      "tableNumber": 164,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx"
     },
     "dst-users-guide-table-pfm-22-messages": {
-      "tableNumber": 194,
+      "tableNumber": 165,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "368-pfm-22.mdx"
     },
     "dst-users-guide-table-pfm-23-regions": {
-      "tableNumber": 195,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "369-pfm-23.mdx"
-    },
-    "dst-users-guide-table-pfm-23-toolbar-inputs": {
-      "tableNumber": 196,
+      "tableNumber": 166,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx"
     },
     "dst-users-guide-table-pfm-23-default-stages": {
-      "tableNumber": 197,
+      "tableNumber": 167,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx"
     },
     "dst-users-guide-table-pfm-23-nodes": {
-      "tableNumber": 198,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "369-pfm-23.mdx"
-    },
-    "dst-users-guide-table-pfm-23-results": {
-      "tableNumber": 199,
+      "tableNumber": 168,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx"
     },
     "dst-users-guide-table-pfm-23-messages": {
-      "tableNumber": 200,
+      "tableNumber": 169,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "369-pfm-23.mdx"
     },
     "dst-users-guide-table-consequences-inundation-geometry-regions": {
-      "tableNumber": 201,
+      "tableNumber": 170,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx"
     },
     "dst-users-guide-table-consequences-model-area": {
-      "tableNumber": 202,
+      "tableNumber": 171,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx"
     },
     "dst-users-guide-table-consequences-dam-centerline": {
-      "tableNumber": 203,
+      "tableNumber": 172,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx"
     },
     "dst-users-guide-table-consequences-river": {
-      "tableNumber": 204,
+      "tableNumber": 173,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx"
     },
     "dst-users-guide-table-consequences-refinement": {
-      "tableNumber": 205,
+      "tableNumber": 174,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "401-inundation-geometry.mdx"
     },
     "dst-users-guide-table-consequences-inundation-analysis-regions": {
-      "tableNumber": 206,
+      "tableNumber": 175,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-table-consequences-plan-settings": {
-      "tableNumber": 207,
+      "tableNumber": 176,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-table-consequences-breach": {
-      "tableNumber": 208,
+      "tableNumber": 177,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-table-consequences-inflow-regions": {
-      "tableNumber": 209,
+      "tableNumber": 178,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-table-consequences-trapezoidal-hydrograph": {
-      "tableNumber": 210,
+      "tableNumber": 179,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-table-consequences-consequence-data-regions": {
-      "tableNumber": 211,
+      "tableNumber": 180,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "403-consequence-data.mdx"
     },
     "dst-users-guide-table-consequences-structure": {
-      "tableNumber": 212,
+      "tableNumber": 181,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "403-consequence-data.mdx"
     },
     "dst-users-guide-table-consequences-emergency-response": {
-      "tableNumber": 213,
+      "tableNumber": 182,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "403-consequence-data.mdx"
     },
     "dst-users-guide-table-consequences-consequence-analysis-regions": {
-      "tableNumber": 214,
+      "tableNumber": 183,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "404-consequence-analysis.mdx"
     },
     "dst-users-guide-table-consequences-hazard": {
-      "tableNumber": 215,
+      "tableNumber": 184,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "404-consequence-analysis.mdx"
     },
     "dst-users-guide-table-consequence-analysis-advanced-notice": {
-      "tableNumber": 216,
+      "tableNumber": 185,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "404-consequence-analysis.mdx"
     },
     "dst-users-guide-table-consequences-results-map-regions": {
-      "tableNumber": 217,
+      "tableNumber": 186,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "405-results-map.mdx"
     },
     "dst-users-guide-table-results-map-structure-classes": {
-      "tableNumber": 218,
+      "tableNumber": 187,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "405-results-map.mdx"
     },
     "dst-users-guide-table-consequences-results-data-regions": {
-      "tableNumber": 219,
+      "tableNumber": 188,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "406-results-data.mdx"
     },
     "dst-users-guide-table-consequences-function-rows": {
-      "tableNumber": 220,
+      "tableNumber": 189,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "406-results-data.mdx"
     },
     "dst-users-guide-table-risk-setup-regions": {
-      "tableNumber": 221,
+      "tableNumber": 190,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "501-risk-analysis-setup.mdx"
     },
     "dst-users-guide-table-risk-setup-columns": {
-      "tableNumber": 222,
+      "tableNumber": 191,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "501-risk-analysis-setup.mdx"
     },
     "dst-users-guide-table-risk-results-regions": {
-      "tableNumber": 223,
+      "tableNumber": 192,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "502-risk-analysis-results.mdx"
     },
     "dst-users-guide-table-risk-components": {
-      "tableNumber": 224,
+      "tableNumber": 193,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "502-risk-analysis-results.mdx"
     },
     "dst-users-guide-table-major-findings-regions": {
-      "tableNumber": 225,
-      "parentDocId": "dst-users-guide-v1.0",
-      "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "600-major-findings.mdx"
-    },
-    "dst-users-guide-table-major-findings-messages": {
-      "tableNumber": 226,
+      "tableNumber": 194,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "600-major-findings.mdx"
     },
     "dst-users-guide-table-review-roles": {
-      "tableNumber": 227,
+      "tableNumber": 195,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-phases": {
-      "tableNumber": 228,
+      "tableNumber": 196,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-levels-regions": {
-      "tableNumber": 229,
+      "tableNumber": 197,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-level-regions": {
-      "tableNumber": 230,
+      "tableNumber": 198,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-level-filters": {
-      "tableNumber": 231,
+      "tableNumber": 199,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-comment-statuses": {
-      "tableNumber": 232,
+      "tableNumber": 200,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-new-comment-inputs": {
-      "tableNumber": 233,
+      "tableNumber": 201,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-table-review-response-inputs": {
-      "tableNumber": 234,
+      "tableNumber": 202,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
@@ -2464,188 +3584,302 @@
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "203-seismic-hazard.mdx"
     },
-    "dst-users-guide-video-cross-section-editor-canvas": {
+    "dst-users-guide-video-dam-information-copy-new-base": {
       "videoNumber": 20,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
-      "docId": "311-cross-section-editors.mdx"
+      "docId": "310-dam-information.mdx"
     },
-    "dst-users-guide-video-cross-section-edit-points": {
+    "dst-users-guide-video-cross-section-editor-canvas": {
       "videoNumber": 21,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-paste-drawing": {
+    "dst-users-guide-video-cross-section-edit-points": {
       "videoNumber": 22,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-calibrate-scale": {
+    "dst-users-guide-video-cross-section-paste-drawing": {
       "videoNumber": 23,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-calibrate-points": {
+    "dst-users-guide-video-cross-section-calibrate-scale": {
       "videoNumber": 24,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-trace": {
+    "dst-users-guide-video-cross-section-calibrate-points": {
       "videoNumber": 25,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-blank-canvas": {
+    "dst-users-guide-video-cross-section-trace": {
       "videoNumber": 26,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-draw-core": {
+    "dst-users-guide-video-cross-section-blank-canvas": {
       "videoNumber": 27,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-split-assign": {
+    "dst-users-guide-video-cross-section-draw-core": {
       "videoNumber": 28,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-merge": {
+    "dst-users-guide-video-cross-section-split-assign": {
       "videoNumber": 29,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-berm": {
+    "dst-users-guide-video-cross-section-merge": {
       "videoNumber": 30,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-generator": {
+    "dst-users-guide-video-cross-section-berm": {
       "videoNumber": 31,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-generator-zoned": {
+    "dst-users-guide-video-cross-section-generator": {
       "videoNumber": 32,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-cross-section-paste-coordinates": {
+    "dst-users-guide-video-cross-section-generator-zoned": {
       "videoNumber": 33,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "311-cross-section-editors.mdx"
     },
-    "dst-users-guide-video-failure-mode-evaluation-curves": {
+    "dst-users-guide-video-cross-section-paste-coordinates": {
       "videoNumber": 34,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "311-cross-section-editors.mdx"
+    },
+    "dst-users-guide-video-failure-mode-evaluation-curves": {
+      "videoNumber": 35,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "340-failure-mode-evaluation.mdx"
     },
     "dst-users-guide-video-system-response-revert": {
-      "videoNumber": 35,
+      "videoNumber": 36,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "343-system-response.mdx"
     },
     "dst-users-guide-video-event-tree-slider": {
-      "videoNumber": 36,
+      "videoNumber": 37,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "344-event-trees.mdx"
     },
+    "dst-users-guide-video-inundation-geometry-import-river": {
+      "videoNumber": 38,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-pick-river": {
+      "videoNumber": 39,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-pick-road": {
+      "videoNumber": 40,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-model-area": {
+      "videoNumber": 41,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-dam-centerline": {
+      "videoNumber": 42,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-draw-breakline": {
+      "videoNumber": 43,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-refinement-region": {
+      "videoNumber": 44,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-terrain": {
+      "videoNumber": 45,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-land-cover": {
+      "videoNumber": 46,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-mesh": {
+      "videoNumber": 47,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-rename-feature": {
+      "videoNumber": 48,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-edit-vertices": {
+      "videoNumber": 49,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
+    "dst-users-guide-video-inundation-geometry-delete-feature": {
+      "videoNumber": 50,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "401-inundation-geometry.mdx"
+    },
     "dst-users-guide-video-inflow-hydrograph-type": {
-      "videoNumber": 37,
+      "videoNumber": 51,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-video-inflow-trapezoid-edit": {
-      "videoNumber": 38,
+      "videoNumber": 52,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx"
+    },
+    "dst-users-guide-video-inundation-analysis-run-start": {
+      "videoNumber": 53,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx"
+    },
+    "dst-users-guide-video-inundation-analysis-run-cancel": {
+      "videoNumber": 54,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx"
+    },
+    "dst-users-guide-video-inundation-analysis-run-again": {
+      "videoNumber": 55,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx"
+    },
+    "dst-users-guide-video-inundation-analysis-run-details": {
+      "videoNumber": 56,
+      "parentDocId": "dst-users-guide-v1.0",
+      "parentDocPath": "web-applications/dst/users-guide/v1.0",
+      "docId": "402-inundation-analysis.mdx"
+    },
+    "dst-users-guide-video-inundation-analysis-run-results": {
+      "videoNumber": 57,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-video-inundation-analysis-depth-player": {
-      "videoNumber": 39,
+      "videoNumber": 58,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-video-inundation-analysis-depth-at-point": {
-      "videoNumber": 40,
+      "videoNumber": 59,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-video-inundation-analysis-dam-results": {
-      "videoNumber": 41,
+      "videoNumber": 60,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "402-inundation-analysis.mdx"
     },
     "dst-users-guide-video-results-map-levels": {
-      "videoNumber": 42,
+      "videoNumber": 61,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "405-results-map.mdx"
     },
     "dst-users-guide-video-risk-results-toggles": {
-      "videoNumber": 43,
+      "videoNumber": 62,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "502-risk-analysis-results.mdx"
     },
     "dst-users-guide-video-review-comment-filters": {
-      "videoNumber": 44,
+      "videoNumber": 63,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-new-comment": {
-      "videoNumber": 45,
+      "videoNumber": 64,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-no-comments": {
-      "videoNumber": 46,
+      "videoNumber": 65,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-team-response": {
-      "videoNumber": 47,
+      "videoNumber": 66,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-submit-backcheck": {
-      "videoNumber": 48,
+      "videoNumber": 67,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-backcheck": {
-      "videoNumber": 49,
+      "videoNumber": 68,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
     },
     "dst-users-guide-video-review-approve": {
-      "videoNumber": 50,
+      "videoNumber": 69,
       "parentDocId": "dst-users-guide-v1.0",
       "parentDocPath": "web-applications/dst/users-guide/v1.0",
       "docId": "700-review.mdx"
