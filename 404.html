@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Opening the live site</title>
+<script>
+  var m = location.pathname.match(/^\/RMC-Software-Documentation-Previews\/pr-\d+\/(.*)$/);
+  if (m) location.replace("https://usace-rmc.github.io/RMC-Software-Documentation/" + m[1] + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>This page isn't part of a review preview. <a href="https://usace-rmc.github.io/RMC-Software-Documentation/">Open the live RMC Software Documentation site</a>.</p>
+</body>
+</html>
